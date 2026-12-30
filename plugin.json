@@ -1,0 +1,8 @@
+{
+  "name": "gemini-neko-theme",
+  "displayName": "Gemini Neko",
+  "description": "Dual-mode (Dark & Light) Gemini-chan UI theme featuring the faithful original hanging Gemini cat-bar flush on the right edge, with fixed hand, seamless convex barrel stretch, intact fluffy tail, and organic idle animations.",
+  "logo": "assets/logo.jpg",
+  "version": "5.12.0",
+  "repository": "https://github.com/dooooobe/gemini-neko-theme"
+}

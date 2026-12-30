@@ -1,0 +1,52 @@
+{
+  "id": "gemini-neko-light",
+  "label": "Gemini Neko",
+  "mode": "light",
+  "seeds": {
+    "background": "#f6f5fc",
+    "foreground": "#1f1f3a",
+    "primary": "#635ae0",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#0e6e8a",
+    "sidebar": "#eceaf7",
+    "card": "#ffffffeb",
+    "homeGlow": "#a79bff2e",
+    "border": "#635ae024",
+    "cardBorder": "#8c7ae642",
+    "link": "#5548cf",
+    "success": "#0f7a58",
+    "warning": "#a06200",
+    "error": "#c42770",
+    "sidebarStrong": "#e4e1f4",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#635ae042",
+    "cardBorderStrong": "#d975b857"
+  },
+  "syntax": {
+    "comment": "#696b91",
+    "punctuation": "#585b82",
+    "property": "#2c5bb5",
+    "deleted": "#c42770",
+    "inserted": "#0f7a58",
+    "tag": "#be2e7c",
+    "constant": "#a06200",
+    "number": "#9c5900",
+    "string": "#157350",
+    "attrName": "#6640c4",
+    "builtin": "#0b6e82",
+    "operator": "#4a4cc4",
+    "variable": "#1f1f3a",
+    "attrValue": "#0e7490",
+    "keyword": "#6e42db",
+    "function": "#2558c4",
+    "className": "#b02b73",
+    "regex": "#8f5400"
+  },
+  "wallpapers": {
+    "chat": {
+      "src": "assets/chat-bg-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

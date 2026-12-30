@@ -1,0 +1,46 @@
+MIT License
+
+Copyright (c) 2026 Gemini Neko Theme Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Artwork Notice / 插画素材声明:
+
+The MIT License above applies solely to the theme configuration files, SVG
+layering structure, CSS animation rules, and documentation in this repository.
+It does NOT grant any copyright license over the embedded character artwork.
+
+The embedded character artwork ("被拎起的Gemini娘猫条") is sourced from:
+- Work page: https://xn--pssy23gqgbz2d718b.com/works/gemini-1c995eaa472a.html
+- Metadata:  https://xn--pssy23gqgbz2d718b.com/open-api/v1/works/sticker_fb40fe0cf0b41c995eaa472a.json
+- Gallery repositories: https://github.com/lmy414/bluedafeiyu & https://github.com/lmy414/ai-girl-stickers
+
+Per the source gallery metadata, the original artist is currently unlisted
+(author: null), the gallery submission attribution is "ikea鯊鯊最可愛" (explicitly
+noted by the gallery as not confirmed to be the original author), and the
+artwork license is marked as unknown (all rights remain with the original
+copyright holder).
+
+This artwork is included strictly for non-commercial personal desktop theme
+customization and technical sharing. If you are the original artist or rights
+holder and wish to request credit updates or asset removal, please open a
+GitHub Issue in this repository and it will be addressed promptly (gallery-side
+requests: https://github.com/lmy414/ai-girl-stickers/issues/new?template=takedown-request.yml).
